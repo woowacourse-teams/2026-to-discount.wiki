@@ -75,7 +75,7 @@ git log --follow --oneline -- web/src/App.jsx
 
 ---
 
-<details><summary><h3>초안 </h3></summary>
+<details><summary><h3>초안</h3></summary>
 
 # to-discount
 
