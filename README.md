@@ -23,14 +23,14 @@
 
 | 문서 | 내용 |
 |---|---|
-| [온보딩](ONBOARDING.md) | 개발 환경 구성과 실행 — **처음이면 여기부터** |
-| [오케스트레이션 계약](docs/ORCHESTRATION.md) | 층을 가로지를 때 지켜야 하는 것과, 실제로 사고가 났던 지점 |
-| [기술 선택과 근거](docs/TECH-CHOICES.md) | 무엇을 골랐고, 무엇이 아쉽고, 플랜 B는 무엇인지 |
-| [컨벤션](docs/CONVENTIONS.md) | 커밋·주석·문서·데이터 규칙 |
-| [의사결정기록](docs/decisions/) | 되돌리기 어려운 판단과 근거 |
+| [온보딩](https://github.com/woowacourse-teams/2026-to-discount/blob/main/ONBOARDING.md) | 개발 환경 구성과 실행 — **처음이면 여기부터** |
+| [오케스트레이션 계약](https://github.com/woowacourse-teams/2026-to-discount/blob/main/docs/ORCHESTRATION.md) | 층을 가로지를 때 지켜야 하는 것과, 실제로 사고가 났던 지점 |
+| [기술 선택과 근거](https://github.com/woowacourse-teams/2026-to-discount/blob/main/docs/TECH-CHOICES.md) | 무엇을 골랐고, 무엇이 아쉽고, 플랜 B는 무엇인지 |
+| [컨벤션](https://github.com/woowacourse-teams/2026-to-discount/blob/main/docs/CONVENTIONS.md) | 커밋·주석·문서·데이터 규칙 |
+| [의사결정기록](https://github.com/woowacourse-teams/2026-to-discount/tree/main/docs/decisions) | 되돌리기 어려운 판단과 근거 |
 
 앱별 계약과 ADR은 각 디렉터리의 `docs/` 아래에 있다 —
-[tracker](tracker/docs/) 17건 · [api](api/docs/) 9건 · [web](web/docs/) 2건.
+[tracker](https://github.com/woowacourse-teams/2026-to-discount/tree/main/tracker/docs/) 17건 · [api](https://github.com/woowacourse-teams/2026-to-discount/tree/main/api/docs/) 9건 · [web](https://github.com/woowacourse-teams/2026-to-discount/tree/main/web/docs/) 2건.
 
 ## 이 저장소를 읽는 법
 
