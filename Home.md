@@ -29,5 +29,6 @@
   - [ONBOARDING, 환경 구축과 실행](https://github.com/woowacourse-teams/2026-to-discount/wiki/ONBOARDING)
   - [주요 기술 선택과 판단 근거](https://github.com/woowacourse-teams/2026-to-discount/wiki/TECH%E2%80%90CHOICES)
   - [검토한 대안과 트레이드오프](https://github.com/woowacourse-teams/2026-to-discount/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%EA%B3%BC-%EA%B7%BC%EA%B1%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B2%80%ED%86%A0-%EB%8C%80%EC%95%88,-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%EC%98%A4%ED%94%84)
+  - [환경 재현 또는 실행을 확인한 결과](https://github.com/woowacourse-teams/2026-to-discount/wiki/%ED%99%98%EA%B2%BD-%EC%9E%AC%ED%98%84-%EB%98%90%EB%8A%94-%EC%8B%A4%ED%96%89%EC%9D%84-%ED%99%95%EC%9D%B8%ED%95%9C-%EA%B2%B0%EA%B3%BC)
 
 <br class="Apple-interchange-newline">
