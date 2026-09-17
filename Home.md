@@ -7,7 +7,7 @@
 
 <details><summary><h3>진행 개요</h3></summary>
 
-<h3 id="user-content-스프린트별-제출물-정리" style="box-sizing: border-box; border: 0px solid oklch(0.922 0 0); margin: 24px 0px 16px; padding: 0px; outline-color: oklab(0.708 0 0 / 0.5); font-size: 1.25em; font-weight: 600; color: rgb(17, 24, 39); line-height: 1.25; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: oklch(1 0 0); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">스프린트별 제출물 정리</h3>
+<h3 id="user-content-스프린트별-제출물-정리">스프린트별 제출물 정리</h3>
 
 | 스프린트 | 레벨3 주차 | 기간 | 기술 | 제품 | 소프트스킬
 | -- | -- | -- | -- | -- | --
